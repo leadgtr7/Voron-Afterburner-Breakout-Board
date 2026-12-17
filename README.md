@@ -20,6 +20,9 @@ This does not replace the need for a BAT-85 (or similar schottky diode) on the p
 
 You will find a spreadsheet with all the wiring colors and info here as well as a part BOM
 https://github.com/leadgtr7/Voron-Afterburner-Breakout-Board/blob/main/Voron%20Toolhead%20Breakout%20Board.xlsx
+
+If you don't have a spreadsheet app, BOM.csv is a plain-text copy of the BOM sheet from that spreadsheet - it opens in Google Sheets, LibreOffice or any text editor, and GitHub renders it as a table:
+https://github.com/leadgtr7/Voron-Afterburner-Breakout-Board/blob/main/BOM.csv
 https://github.com/leadgtr7/Voron-Afterburner-Breakout-Board/blob/main/AB%20BOB%20Wiring%20Diagram.pdf
 
 kicad files are here
